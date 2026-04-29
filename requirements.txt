@@ -1,0 +1,6 @@
+transformers
+huggingface
+requests
+python-dotenv
+chromadb
+sentence-transformers
